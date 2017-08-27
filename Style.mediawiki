@@ -1,0 +1,36 @@
+Common: Use the name stored IN the torrent file. This is the common behaviour of most torrent clients. What is bad about this is it is hard or impossible to tell what files and folders come from what .torrent file.
+
+This means you end up with things like this:
+
+    Greenwing - Season 1.torrent
+    Greenwing - Season 2.torrent
+    GREENWING/
+    GWSeason0002/
+
+Or worse:
+
+    Greenwing - Season 1.torrent
+    Greenwing - Season 2.torrent
+    greenwing/
+
+and perhaps the torrents overwrite each other if they both save into the same file. (e.g. "greenwing/e01.avi")
+
+This makes organisation (and security) rather difficult.
+
+improved: Use the name OF the torrent file (minus .torrent) to make a folder in which all files from the torrent live. "x.torrent" always saves into "x/".
+
+What is good about this is it is very easy to see which files come from which torrents. And you can rename the folder as long as you also rename the torrent file.
+
+This makes it easy to create organisations like:
+
+    Greenwing/
+        Season 01.torrent
+        Season 01/
+        Season 02.torrent
+        Season 02/
+
+See "torrentsolver solve" for information about renaming files too!
+
+a note for bittornado users:
+'--style common' is what bittornado calls '--saveas_style 2' 
+'--style improved' is what bittornado calls '--saveas_style 3'
