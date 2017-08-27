@@ -27,26 +27,26 @@ Family Guy/
 
 What a mess! Especially as sorting the names doesn't produce episode order. Something like:
 
-Family Guy/
-    Season 06.torrent
-    Season 06/
-        e01.avi
-        e02.avi
-        e03.avi
-        e04.avi
-        e05.avi
-        e06.avi
-        e07.avi
-        e08.avi
-        e09.avi
-        e10.avi
-        sepcial.avi
+    Family Guy/
+        Season 06.torrent
+        Season 06/
+            e01.avi
+            e02.avi
+            e03.avi
+            e04.avi
+            e05.avi
+            e06.avi
+            e07.avi
+            e08.avi
+            e09.avi
+            e10.avi
+            sepcial.avi
 
 would be nicer ... but then you could not seed.
 
 You either keep the horrible names to keep seeding. Or you rename but then can't seed any more.
 
-Now you can rename the folders and the files and still seed using `torrentsolver solve`! 
-e.g. `torrentsolver solve Season 06.torrent seed_from_here`
+Now you can rename the folders and the files and still seed using "torrentsolver solve"! 
+e.g. "torrentsolver solve Season 06.torrent seed_from_here"
 
 The only caveat presently is that, though original files can have any names, they must ALL be present.
