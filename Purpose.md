@@ -27,19 +27,21 @@ Family Guy/
 
 What a mess! Especially as sorting the names doesn't produce episode order. Something like:
 
-Family Guy/    Season 06.torrent 
-    Season 06/ 
+Family Guy/
+    Season 06.torrent
+    Season 06/
         e01.avi
         e02.avi
         e03.avi
-        e04.avi 
-        e05.avi 
-        e06.avi 
-        e07.avi 
-        e08.avi 
-        e09.avi 
-        e10.avi 
+        e04.avi
+        e05.avi
+        e06.avi
+        e07.avi
+        e08.avi
+        e09.avi
+        e10.avi
         sepcial.avi
+
 would be nicer ... but then you could not seed.
 
 You either keep the horrible names to keep seeding. Or you rename but then can't seed any more.
