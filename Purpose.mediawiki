@@ -10,20 +10,20 @@ For example:
 
 Imagine you download Season 6 of Family Guy and it comes out like this:
 
-Family Guy/
-	Season 06.torrent 
-	family_guy_season6/ 
-		family.guy.604.pdtv.real-lol.avi 
-		family.guy.606.pdtv-lol.avi 
-		family.guy.s06e01.hr.pdtv.xvid-ctu.avi
-		Family.Guy.S06E02.REAL.HR.PDTV.XviD-CTU.avi 
-		family.guy.s06e03.pdtv.xvid-xor.[VTV].avi 
-		Family.Guy.S06E05.REPACK.PDTV.XviD-XOR.[TvT].avi 
-		family.guy.s06e07.pdtv.xvid-xor.avi 
-		family.guy.s06e08.pdtv.xvid-0tv.avi 
-		Family.Guy.S06E09.PDTV.XviD-XOR.avi 
-		family.guy.s06e10.pdtv.xvid-xor.avi 
-		family.guy.s06.special.100th.pdtv-lol.avi
+    Family Guy/
+        Season 06.torrent 
+    	family_guy_season6/ 
+            family.guy.604.pdtv.real-lol.avi 
+            family.guy.606.pdtv-lol.avi 
+            family.guy.s06e01.hr.pdtv.xvid-ctu.avi
+            Family.Guy.S06E02.REAL.HR.PDTV.XviD-CTU.avi 
+            family.guy.s06e03.pdtv.xvid-xor.[VTV].avi 
+            Family.Guy.S06E05.REPACK.PDTV.XviD-XOR.[TvT].avi 
+            family.guy.s06e07.pdtv.xvid-xor.avi 
+            family.guy.s06e08.pdtv.xvid-0tv.avi 
+            family.Guy.S06E09.PDTV.XviD-XOR.avi 
+            family.guy.s06e10.pdtv.xvid-xor.avi 
+            family.guy.s06.special.100th.pdtv-lol.avi
 
 What a mess! Especially as sorting the names doesn't produce episode order. Something like:
 
