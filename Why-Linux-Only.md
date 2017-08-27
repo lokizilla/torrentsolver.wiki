@@ -1,5 +1,3 @@
-### Why Linux Only
-
 Because we need symlinks if we are to do this without the involvement of the torrent client.
 
 This is just a proof of concept. I didn't want to dive in and hack Azureus (and every other torrent client) ... not today at least. Using symlinks gives instant compatibility with all Linux torrent clients for minimal effort today.
