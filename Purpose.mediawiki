@@ -46,7 +46,7 @@ would be nicer ... but then you could not seed.
 
 You either keep the horrible names to keep seeding. Or you rename but then can't seed any more.
 
-Now you can rename the folders and the files and still seed using "torrentsolver solve"! 
+Now you can rename the folders and the files and still seed using "torrentsolver solve"!
 e.g. "torrentsolver solve Season 06.torrent seed_from_here"
 
 The only caveat presently is that, though original files can have any names, they must ALL be present.
